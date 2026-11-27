@@ -1,0 +1,26 @@
+{
+  "title": "大数据知识体系",
+  "updated": "2026-11-24",
+  "approved": {},
+  "current": {
+    "plane": null,
+    "node": null,
+    "note": "正在从 Spark 批处理概念过渡到第一次日报对账。已讨论分区、DAG 和 Shuffle。上机及 SQL 独立实操水平尚未确认。"
+  },
+  "problem": {
+    "question": "同一份支付明细，怎样按支付日和商家算出可信日报，并验证 Spark 的结果与 MySQL 一致？",
+    "scene": "商家支付日报。输入包含跨日支付、重复 event_id 和失败记录。对齐时区、去重规则、有效状态及金额精度。",
+    "explanation": "先统一统计口径，去重并筛选有效支付，再按支付日与商家求和。Spark 可在输入分区内先做局部汇总，必要时按分组键交换部分结果，再做最终合并。",
+    "next": "先手算或用 MySQL 定出基准，再用本地 Spark SQL 跑同一份数据。观察 EXPLAIN 的执行计划。",
+    "pass": "两份输出逐行一致，能指出这条执行计划是否有 Exchange，以及它为什么出现在该位置。"
+  },
+  "planes": [],
+  "links": [],
+  "investigations": [],
+  "updates": [
+    {
+      "date": "2026-11-24",
+      "summary": "保存阶段一问题、初步解释及实操验收。阶段二与三均无已批准资产。"
+    }
+  ]
+}

@@ -1,0 +1,1879 @@
+{
+  "chapters": [
+    {
+      "chapterUid": 1,
+      "chapterIdx": 1,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "封面",
+      "wordCount": 1,
+      "price": 0,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 2,
+      "chapterIdx": 2,
+      "updateTime": 1781688985,
+      "level": 1,
+      "title": "版权信息",
+      "wordCount": 606,
+      "price": 0,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 3,
+      "chapterIdx": 3,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "内容提要",
+      "wordCount": 340,
+      "price": 0,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 4,
+      "chapterIdx": 4,
+      "updateTime": 1781520976,
+      "anchors": [
+        {
+          "title": "为什么Harness比模型更重要",
+          "anchor": "sigil_toc_id_1",
+          "level": 2
+        },
+        {
+          "title": "这本书讲什么",
+          "anchor": "sigil_toc_id_2",
+          "level": 2
+        },
+        {
+          "title": "关于Claude一词的用法",
+          "anchor": "sigil_toc_id_3",
+          "level": 2
+        },
+        {
+          "title": "这本书适合谁阅读",
+          "anchor": "sigil_toc_id_4",
+          "level": 2
+        },
+        {
+          "title": "如何阅读这本书",
+          "anchor": "sigil_toc_id_5",
+          "level": 2
+        }
+      ],
+      "title": "前言",
+      "wordCount": 3068,
+      "price": 0,
+      "isMPChapter": 0,
+      "paid": 0,
+      "level": 1
+    },
+    {
+      "chapterUid": 5,
+      "chapterIdx": 5,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "第1章 登高望远：Claude Code技术架构全景",
+      "wordCount": 741,
+      "price": 0,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 36,
+      "chapterIdx": 6,
+      "updateTime": 1781688094,
+      "anchors": [
+        {
+          "title": "1.2 四层架构模型",
+          "anchor": "sigil_toc_id_6",
+          "level": 2
+        },
+        {
+          "title": "1.2.1 记忆层——CLAUDE.md",
+          "anchor": "sigil_toc_id_7",
+          "level": 3
+        },
+        {
+          "title": "1.2.2 扩展层——四大组件",
+          "anchor": "sigil_toc_id_8",
+          "level": 3
+        },
+        {
+          "title": "1.2.3 集成层——连接外部世界",
+          "anchor": "sigil_toc_id_9",
+          "level": 3
+        },
+        {
+          "title": "1.2.4 编程层——Agent SDK",
+          "anchor": "sigil_toc_id_10",
+          "level": 3
+        },
+        {
+          "title": "1.2.5 底层视角：Harness与Agentic Loop",
+          "anchor": "sigil_toc_id_11",
+          "level": 3
+        },
+        {
+          "title": "1.3 组件关系与协作",
+          "anchor": "sigil_toc_id_12",
+          "level": 2
+        },
+        {
+          "title": "1.3.1 触发机制对比",
+          "anchor": "sigil_toc_id_13",
+          "level": 3
+        },
+        {
+          "title": "1.3.2 数据流：一个请求的旅程",
+          "anchor": "sigil_toc_id_14",
+          "level": 3
+        },
+        {
+          "title": "1.3.3 Plugins：组合的打包与分发",
+          "anchor": "sigil_toc_id_15",
+          "level": 3
+        },
+        {
+          "title": "1.4 技术选型指南",
+          "anchor": "sigil_toc_id_16",
+          "level": 2
+        },
+        {
+          "title": "本章小结",
+          "anchor": "sigil_toc_id_17",
+          "level": 2
+        },
+        {
+          "title": "思考题",
+          "anchor": "sigil_toc_id_18",
+          "level": 2
+        }
+      ],
+      "title": "1.1 从命令行助手到Agent框架",
+      "wordCount": 13997,
+      "price": 0,
+      "isMPChapter": 0,
+      "paid": 0,
+      "level": 2
+    },
+    {
+      "chapterUid": 7,
+      "chapterIdx": 7,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "第2章 温故知新：记忆系统工程实践",
+      "wordCount": 592,
+      "price": 0,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 37,
+      "chapterIdx": 8,
+      "updateTime": 1781688094,
+      "anchors": [
+        {
+          "title": "2.2 五层记忆体系",
+          "anchor": "sigil_toc_id_19",
+          "level": 2
+        },
+        {
+          "title": "2.3 CLAUDE.md写作范式",
+          "anchor": "sigil_toc_id_20",
+          "level": 2
+        },
+        {
+          "title": "2.4 条件化规则系统",
+          "anchor": "sigil_toc_id_21",
+          "level": 2
+        },
+        {
+          "title": "2.5 实战：3种典型项目配置",
+          "anchor": "sigil_toc_id_22",
+          "level": 2
+        },
+        {
+          "title": "2.5.1 React前端项目配置",
+          "anchor": "sigil_toc_id_23",
+          "level": 3
+        },
+        {
+          "title": "2.5.2 Node.js后端项目配置",
+          "anchor": "sigil_toc_id_24",
+          "level": 3
+        },
+        {
+          "title": "2.5.3 Python数据项目配置",
+          "anchor": "sigil_toc_id_25",
+          "level": 3
+        },
+        {
+          "title": "本章小结",
+          "anchor": "sigil_toc_id_26",
+          "level": 2
+        },
+        {
+          "title": "思考题",
+          "anchor": "sigil_toc_id_27",
+          "level": 2
+        }
+      ],
+      "title": "2.1 为什么AI需要“记忆”",
+      "wordCount": 14376,
+      "price": 0,
+      "isMPChapter": 0,
+      "paid": 0,
+      "level": 2
+    },
+    {
+      "chapterUid": 9,
+      "chapterIdx": 9,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "第3章 授人以渔：Skills工程实践",
+      "wordCount": 663,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 38,
+      "chapterIdx": 10,
+      "updateTime": 1781688094,
+      "anchors": [
+        {
+          "title": "3.2 解剖一个Skill：骨骼与纹理",
+          "anchor": "sigil_toc_id_28",
+          "level": 2
+        },
+        {
+          "title": "3.2.1 目录结构",
+          "anchor": "sigil_toc_id_29",
+          "level": 3
+        },
+        {
+          "title": "3.2.2 YAML前置元数据：Skill的“身份证”",
+          "anchor": "sigil_toc_id_30",
+          "level": 3
+        },
+        {
+          "title": "3.3 渐进式披露：知识的投资回报率",
+          "anchor": "sigil_toc_id_31",
+          "level": 2
+        },
+        {
+          "title": "3.3.1 图书馆模型",
+          "anchor": "sigil_toc_id_32",
+          "level": 3
+        },
+        {
+          "title": "3.3.2 description的预算机制",
+          "anchor": "sigil_toc_id_33",
+          "level": 3
+        },
+        {
+          "title": "3.4 触发机制：Claude Code如何抉择Skills的调用",
+          "anchor": "sigil_toc_id_34",
+          "level": 2
+        },
+        {
+          "title": "3.4.1 双通道激活机制",
+          "anchor": "sigil_toc_id_35",
+          "level": 3
+        },
+        {
+          "title": "1 显式调用",
+          "anchor": "sigil_toc_id_36",
+          "level": 4
+        },
+        {
+          "title": "2 语义匹配",
+          "anchor": "sigil_toc_id_37",
+          "level": 4
+        },
+        {
+          "title": "3.4.2 description——Skills的灵魂",
+          "anchor": "sigil_toc_id_38",
+          "level": 3
+        },
+        {
+          "title": "3.4.3 防止过触发与欠触发",
+          "anchor": "sigil_toc_id_39",
+          "level": 3
+        },
+        {
+          "title": "1 欠触发",
+          "anchor": "sigil_toc_id_40",
+          "level": 4
+        },
+        {
+          "title": "2 过触发",
+          "anchor": "sigil_toc_id_41",
+          "level": 4
+        },
+        {
+          "title": "3.4.4 参考型Skill与任务型Skill：两种Skill哲学",
+          "anchor": "sigil_toc_id_42",
+          "level": 3
+        },
+        {
+          "title": "1 参考型Skill",
+          "anchor": "sigil_toc_id_43",
+          "level": 4
+        },
+        {
+          "title": "2 任务型Skill",
+          "anchor": "sigil_toc_id_44",
+          "level": 4
+        },
+        {
+          "title": "3.5 SKILL.md正文：是路由器，不是仓库",
+          "anchor": "sigil_toc_id_45",
+          "level": 2
+        },
+        {
+          "title": "3.5.1 路由器思维",
+          "anchor": "sigil_toc_id_46",
+          "level": 3
+        },
+        {
+          "title": "3.5.2 契约式引用",
+          "anchor": "sigil_toc_id_47",
+          "level": 3
+        },
+        {
+          "title": "3.5.3 500行法则",
+          "anchor": "sigil_toc_id_48",
+          "level": 3
+        },
+        {
+          "title": "3.6 allowed-tools：知识约束行动",
+          "anchor": "sigil_toc_id_49",
+          "level": 2
+        },
+        {
+          "title": "3.6.1 权限设计模板",
+          "anchor": "sigil_toc_id_50",
+          "level": 3
+        },
+        {
+          "title": "3.6.2 Bash的精细控制语法",
+          "anchor": "sigil_toc_id_51",
+          "level": 3
+        },
+        {
+          "title": "3.7 参数传递与动态注入",
+          "anchor": "sigil_toc_id_52",
+          "level": 2
+        },
+        {
+          "title": "3.7.1 $ARGUMENTS和位置参数",
+          "anchor": "sigil_toc_id_53",
+          "level": 3
+        },
+        {
+          "title": "3.7.2 动态上下文注入",
+          "anchor": "sigil_toc_id_54",
+          "level": 3
+        },
+        {
+          "title": "3.8 作用域与优先级",
+          "anchor": "sigil_toc_id_55",
+          "level": 2
+        },
+        {
+          "title": "3.9 实战：从零构建3类Skill",
+          "anchor": "sigil_toc_id_56",
+          "level": 2
+        },
+        {
+          "title": "3.9.1 参考型Skill：代码审查",
+          "anchor": "sigil_toc_id_57",
+          "level": 3
+        },
+        {
+          "title": "3.9.2 任务型 Skill：智能提交",
+          "anchor": "sigil_toc_id_58",
+          "level": 3
+        },
+        {
+          "title": "3.9.3 复合型Skill：财务分析（渐进式披露完整案例）",
+          "anchor": "sigil_toc_id_59",
+          "level": 3
+        },
+        {
+          "title": "3.10 Skills的4种设计模式",
+          "anchor": "sigil_toc_id_60",
+          "level": 2
+        },
+        {
+          "title": "3.11 测试与迭代",
+          "anchor": "sigil_toc_id_61",
+          "level": 2
+        },
+        {
+          "title": "3.12 从软件工程看Skills",
+          "anchor": "sigil_toc_id_62",
+          "level": 2
+        },
+        {
+          "title": "1 关注点分离(Separation of Concerns)",
+          "anchor": "sigil_toc_id_63",
+          "level": 3
+        },
+        {
+          "title": "2 依赖倒置(Dependency Inversion)",
+          "anchor": "sigil_toc_id_64",
+          "level": 3
+        },
+        {
+          "title": "3 缓存优化与惰性加载",
+          "anchor": "sigil_toc_id_65",
+          "level": 3
+        },
+        {
+          "title": "4 最小权限原则",
+          "anchor": "sigil_toc_id_66",
+          "level": 3
+        },
+        {
+          "title": "5 开放标准",
+          "anchor": "sigil_toc_id_67",
+          "level": 3
+        },
+        {
+          "title": "本章小结",
+          "anchor": "sigil_toc_id_68",
+          "level": 2
+        },
+        {
+          "title": "思考题",
+          "anchor": "sigil_toc_id_69",
+          "level": 2
+        }
+      ],
+      "title": "3.1 从CLAUDE.md到Skills：知识的两个维度",
+      "wordCount": 25200,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0,
+      "level": 2
+    },
+    {
+      "chapterUid": 11,
+      "chapterIdx": 11,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "第4章 分而治之：子智能体与任务委派的艺术",
+      "wordCount": 504,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 39,
+      "chapterIdx": 12,
+      "updateTime": 1781688094,
+      "anchors": [
+        {
+          "title": "4.2 子智能体的本质",
+          "anchor": "sigil_toc_id_70",
+          "level": 2
+        },
+        {
+          "title": "1 隔离",
+          "anchor": "sigil_toc_id_71",
+          "level": 3
+        },
+        {
+          "title": "2 约束",
+          "anchor": "sigil_toc_id_72",
+          "level": 3
+        },
+        {
+          "title": "3 复用",
+          "anchor": "sigil_toc_id_73",
+          "level": 3
+        },
+        {
+          "title": "4.3 子智能体的定义与配置",
+          "anchor": "sigil_toc_id_74",
+          "level": 2
+        },
+        {
+          "title": "4.4 5种子智能体模式",
+          "anchor": "sigil_toc_id_75",
+          "level": 2
+        },
+        {
+          "title": "4.4.1 只读型：安全的观察者",
+          "anchor": "sigil_toc_id_76",
+          "level": 3
+        },
+        {
+          "title": "4.4.2 执行型：高噪声任务处理器",
+          "anchor": "sigil_toc_id_77",
+          "level": 3
+        },
+        {
+          "title": "4.4.3 并行型：多专家工作流",
+          "anchor": "sigil_toc_id_78",
+          "level": 3
+        },
+        {
+          "title": "4.4.4 流水线型：串行处理链",
+          "anchor": "sigil_toc_id_79",
+          "level": 3
+        },
+        {
+          "title": "4.4.5 团队型：自组织协作机制",
+          "anchor": "sigil_toc_id_80",
+          "level": 3
+        },
+        {
+          "title": "4.5 子智能体与Skills的协作",
+          "anchor": "sigil_toc_id_81",
+          "level": 2
+        },
+        {
+          "title": "方向A：子智能体预加载Skill（子智能体包含Skill）",
+          "anchor": "sigil_toc_id_82",
+          "level": 3
+        },
+        {
+          "title": "方向B：Skill派生子智能体（Skill包含子智能体）",
+          "anchor": "sigil_toc_id_83",
+          "level": 3
+        },
+        {
+          "title": "4.6 Token经济学",
+          "anchor": "sigil_toc_id_84",
+          "level": 2
+        },
+        {
+          "title": "4.7 从软件工程看子智能体",
+          "anchor": "sigil_toc_id_85",
+          "level": 2
+        },
+        {
+          "title": "1 单一职责原则",
+          "anchor": "sigil_toc_id_86",
+          "level": 3
+        },
+        {
+          "title": "2 舱壁模式",
+          "anchor": "sigil_toc_id_87",
+          "level": 3
+        },
+        {
+          "title": "3 MapReduce模式",
+          "anchor": "sigil_toc_id_88",
+          "level": 3
+        },
+        {
+          "title": "4 责任链模式",
+          "anchor": "sigil_toc_id_89",
+          "level": 3
+        },
+        {
+          "title": "4.8 实战注意事项",
+          "anchor": "sigil_toc_id_90",
+          "level": 2
+        },
+        {
+          "title": "本章小结",
+          "anchor": "sigil_toc_id_91",
+          "level": 2
+        },
+        {
+          "title": "思考题",
+          "anchor": "sigil_toc_id_92",
+          "level": 2
+        }
+      ],
+      "title": "4.1 上下文窗口的困境",
+      "wordCount": 22750,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0,
+      "level": 2
+    },
+    {
+      "chapterUid": 13,
+      "chapterIdx": 13,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "第5章 防微杜渐：Hooks事件驱动自动化",
+      "wordCount": 628,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 40,
+      "chapterIdx": 14,
+      "updateTime": 1781688094,
+      "anchors": [
+        {
+          "title": "5.2 事件生命周期：17个事件",
+          "anchor": "sigil_toc_id_93",
+          "level": 2
+        },
+        {
+          "title": "5.2.1 会话级事件",
+          "anchor": "sigil_toc_id_94",
+          "level": 3
+        },
+        {
+          "title": "1 SessionStart",
+          "anchor": "sigil_toc_id_95",
+          "level": 4
+        },
+        {
+          "title": "2 SessionEnd",
+          "anchor": "sigil_toc_id_96",
+          "level": 4
+        },
+        {
+          "title": "3 PreCompact",
+          "anchor": "sigil_toc_id_97",
+          "level": 4
+        },
+        {
+          "title": "5.2.2 工具调用事件",
+          "anchor": "sigil_toc_id_98",
+          "level": 3
+        },
+        {
+          "title": "1 PreToolUse（整个Hooks系统中最强大的事件）",
+          "anchor": "sigil_toc_id_99",
+          "level": 4
+        },
+        {
+          "title": "2 PostToolUse",
+          "anchor": "sigil_toc_id_100",
+          "level": 4
+        },
+        {
+          "title": "3 PostToolUseFailure",
+          "anchor": "sigil_toc_id_101",
+          "level": 4
+        },
+        {
+          "title": "4 PermissionRequest",
+          "anchor": "sigil_toc_id_102",
+          "level": 4
+        },
+        {
+          "title": "5 UserPromptSubmit",
+          "anchor": "sigil_toc_id_103",
+          "level": 4
+        },
+        {
+          "title": "5.2.3 子智能体事件",
+          "anchor": "sigil_toc_id_104",
+          "level": 3
+        },
+        {
+          "title": "1 SubagentStart",
+          "anchor": "sigil_toc_id_105",
+          "level": 4
+        },
+        {
+          "title": "2 SubagentStop",
+          "anchor": "sigil_toc_id_106",
+          "level": 4
+        },
+        {
+          "title": "5.2.4 完成事件",
+          "anchor": "sigil_toc_id_107",
+          "level": 3
+        },
+        {
+          "title": "1 Stop",
+          "anchor": "sigil_toc_id_108",
+          "level": 4
+        },
+        {
+          "title": "2 Notification",
+          "anchor": "sigil_toc_id_109",
+          "level": 4
+        },
+        {
+          "title": "5.2.5 较新的事件类型",
+          "anchor": "sigil_toc_id_110",
+          "level": 3
+        },
+        {
+          "title": "1 TeammateIdle与TaskCompleted",
+          "anchor": "sigil_toc_id_111",
+          "level": 4
+        },
+        {
+          "title": "2 ConfigChange",
+          "anchor": "sigil_toc_id_112",
+          "level": 4
+        },
+        {
+          "title": "3 WorktreeCreate与WorktreeRemove",
+          "anchor": "sigil_toc_id_113",
+          "level": 4
+        },
+        {
+          "title": "5.2.6 “能否阻止”：最关键的维度",
+          "anchor": "sigil_toc_id_114",
+          "level": 3
+        },
+        {
+          "title": "5.3 配置体系：6个位置，6种用途",
+          "anchor": "sigil_toc_id_115",
+          "level": 2
+        },
+        {
+          "title": "5.4 3种处理器类型：确定性的阶梯",
+          "anchor": "sigil_toc_id_116",
+          "level": 2
+        },
+        {
+          "title": "5.4.1 command类型：确定性规则",
+          "anchor": "sigil_toc_id_117",
+          "level": 3
+        },
+        {
+          "title": "5.4.2 prompt类型：单次大模型评估",
+          "anchor": "sigil_toc_id_118",
+          "level": 3
+        },
+        {
+          "title": "5.4.3 agent类型：多轮子智能体验证",
+          "anchor": "sigil_toc_id_119",
+          "level": 3
+        },
+        {
+          "title": "5.5 hookSpecificOutput：与Claude交流的协议",
+          "anchor": "sigil_toc_id_120",
+          "level": 2
+        },
+        {
+          "title": "5.6 工程实战一：安全防护体系",
+          "anchor": "sigil_toc_id_121",
+          "level": 2
+        },
+        {
+          "title": "5.6.1 PreToolUse：危险命令拦截",
+          "anchor": "sigil_toc_id_122",
+          "level": 3
+        },
+        {
+          "title": "5.6.2 PreToolUse：敏感文件保护",
+          "anchor": "sigil_toc_id_123",
+          "level": 3
+        },
+        {
+          "title": "5.6.3 PostToolUse：全量操作审计",
+          "anchor": "sigil_toc_id_124",
+          "level": 3
+        },
+        {
+          "title": "5.6.4 完整配置",
+          "anchor": "sigil_toc_id_125",
+          "level": 3
+        },
+        {
+          "title": "5.7 工程实战二：代码质量自动化",
+          "anchor": "sigil_toc_id_126",
+          "level": 2
+        },
+        {
+          "title": "5.7.1 PostToolUse：自动格式化",
+          "anchor": "sigil_toc_id_127",
+          "level": 3
+        },
+        {
+          "title": "5.7.2 PostToolUse：Lint反馈循环",
+          "anchor": "sigil_toc_id_128",
+          "level": 3
+        },
+        {
+          "title": "5.7.3 Stop Hook：测试质量门控",
+          "anchor": "sigil_toc_id_129",
+          "level": 3
+        },
+        {
+          "title": "5.8 子智能体Hooks：精准的上下文管理",
+          "anchor": "sigil_toc_id_130",
+          "level": 2
+        },
+        {
+          "title": "5.8.1 全局与Frontmatter：精度问题",
+          "anchor": "sigil_toc_id_131",
+          "level": 3
+        },
+        {
+          "title": "5.8.2 SubagentStart：自动注入上下文",
+          "anchor": "sigil_toc_id_132",
+          "level": 3
+        },
+        {
+          "title": "5.8.3 SubagentStop：验证输出质量",
+          "anchor": "sigil_toc_id_133",
+          "level": 3
+        },
+        {
+          "title": "5.9 异步Hooks：后台执行不阻塞",
+          "anchor": "sigil_toc_id_134",
+          "level": 2
+        },
+        {
+          "title": "5.10 环境变量与调试",
+          "anchor": "sigil_toc_id_135",
+          "level": 2
+        },
+        {
+          "title": "5.10.1 Hooks可用的环境变量",
+          "anchor": "sigil_toc_id_136",
+          "level": 3
+        },
+        {
+          "title": "5.10.2 调试“三板斧”",
+          "anchor": "sigil_toc_id_137",
+          "level": 3
+        },
+        {
+          "title": "5.10.3 常见陷阱",
+          "anchor": "sigil_toc_id_138",
+          "level": 3
+        },
+        {
+          "title": "5.11 工程设计方法论",
+          "anchor": "sigil_toc_id_139",
+          "level": 2
+        },
+        {
+          "title": "本章小结",
+          "anchor": "sigil_toc_id_140",
+          "level": 2
+        },
+        {
+          "title": "思考题",
+          "anchor": "sigil_toc_id_141",
+          "level": 2
+        }
+      ],
+      "title": "5.1 Hooks在Claude扩展体系中的定位",
+      "wordCount": 19727,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0,
+      "level": 2
+    },
+    {
+      "chapterUid": 15,
+      "chapterIdx": 15,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "第6章 海纳百川：MCP",
+      "wordCount": 587,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 41,
+      "chapterIdx": 16,
+      "updateTime": 1781688094,
+      "anchors": [
+        {
+          "title": "6.2 架构：客户端–服务器与JSON-RPC",
+          "anchor": "sigil_toc_id_142",
+          "level": 2
+        },
+        {
+          "title": "1 Tools",
+          "anchor": "sigil_toc_id_143",
+          "level": 3
+        },
+        {
+          "title": "2 Resources",
+          "anchor": "sigil_toc_id_144",
+          "level": 3
+        },
+        {
+          "title": "3 Prompts",
+          "anchor": "sigil_toc_id_145",
+          "level": 3
+        },
+        {
+          "title": "6.3 传输方式：连接的3种形态",
+          "anchor": "sigil_toc_id_146",
+          "level": 2
+        },
+        {
+          "title": "6.4 配置详解：从CLI到配置文件",
+          "anchor": "sigil_toc_id_147",
+          "level": 2
+        },
+        {
+          "title": "6.4.1 CLI快速配置",
+          "anchor": "sigil_toc_id_148",
+          "level": 3
+        },
+        {
+          "title": "6.4.2 .mcp.json 配置文件",
+          "anchor": "sigil_toc_id_149",
+          "level": 3
+        },
+        {
+          "title": "6.4.3 配置文件的位置与作用域",
+          "anchor": "sigil_toc_id_150",
+          "level": 3
+        },
+        {
+          "title": "6.5 实战一：连接数据库",
+          "anchor": "sigil_toc_id_151",
+          "level": 2
+        },
+        {
+          "title": "6.6 实战二：构建自定义MCP服务器",
+          "anchor": "sigil_toc_id_152",
+          "level": 2
+        },
+        {
+          "title": "6.7 常用MCP服务器生态",
+          "anchor": "sigil_toc_id_153",
+          "level": 2
+        },
+        {
+          "title": "6.7.1 官方MCP服务器",
+          "anchor": "sigil_toc_id_154",
+          "level": 3
+        },
+        {
+          "title": "6.7.2 热门第三方MCP服务器",
+          "anchor": "sigil_toc_id_155",
+          "level": 3
+        },
+        {
+          "title": "6.7.3 实用配置组合",
+          "anchor": "sigil_toc_id_156",
+          "level": 3
+        },
+        {
+          "title": "6.8 安全机制：信任的边界",
+          "anchor": "sigil_toc_id_157",
+          "level": 2
+        },
+        {
+          "title": "6.8.1 三层纵深安全机制",
+          "anchor": "sigil_toc_id_158",
+          "level": 3
+        },
+        {
+          "title": "6.8.2 安全风险与防护",
+          "anchor": "sigil_toc_id_159",
+          "level": 3
+        },
+        {
+          "title": "6.9 MCP+Skills：厨房与菜谱",
+          "anchor": "sigil_toc_id_160",
+          "level": 2
+        },
+        {
+          "title": "6.10 企业级部署",
+          "anchor": "sigil_toc_id_161",
+          "level": 2
+        },
+        {
+          "title": "6.11 调试与故障排除",
+          "anchor": "sigil_toc_id_162",
+          "level": 2
+        },
+        {
+          "title": "6.11.1 常用调试手段",
+          "anchor": "sigil_toc_id_163",
+          "level": 3
+        },
+        {
+          "title": "6.11.2 MCP工具输出的Token管理",
+          "anchor": "sigil_toc_id_164",
+          "level": 3
+        },
+        {
+          "title": "6.11.3 常见问题",
+          "anchor": "sigil_toc_id_165",
+          "level": 3
+        },
+        {
+          "title": "本章小结",
+          "anchor": "sigil_toc_id_166",
+          "level": 2
+        },
+        {
+          "title": "思考题",
+          "anchor": "sigil_toc_id_167",
+          "level": 2
+        }
+      ],
+      "title": "6.1 从M×N到M+N：标准化的力量",
+      "wordCount": 13000,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0,
+      "level": 2
+    },
+    {
+      "chapterUid": 17,
+      "chapterIdx": 17,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "第7章 无为而治：Headless模式与CI/CD集成",
+      "wordCount": 630,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 42,
+      "chapterIdx": 18,
+      "updateTime": 1781688094,
+      "anchors": [
+        {
+          "title": "7.2 核心参数体系：4个维度的控制",
+          "anchor": "sigil_toc_id_168",
+          "level": 2
+        },
+        {
+          "title": "7.2.1 输出格式控制",
+          "anchor": "sigil_toc_id_169",
+          "level": 3
+        },
+        {
+          "title": "1 text格式",
+          "anchor": "sigil_toc_id_170",
+          "level": 4
+        },
+        {
+          "title": "2 json格式",
+          "anchor": "sigil_toc_id_171",
+          "level": 4
+        },
+        {
+          "title": "3 stream-json格式",
+          "anchor": "sigil_toc_id_172",
+          "level": 4
+        },
+        {
+          "title": "7.2.2 成本护栏",
+          "anchor": "sigil_toc_id_173",
+          "level": 3
+        },
+        {
+          "title": "7.2.3 安全边界：工具权限",
+          "anchor": "sigil_toc_id_174",
+          "level": 3
+        },
+        {
+          "title": "7.2.4 执行控制：模型 Prompt 结构化输出",
+          "anchor": "sigil_toc_id_175",
+          "level": 3
+        },
+        {
+          "title": "1 模型选择",
+          "anchor": "sigil_toc_id_176",
+          "level": 4
+        },
+        {
+          "title": "2 System Prompt定制",
+          "anchor": "sigil_toc_id_177",
+          "level": 4
+        },
+        {
+          "title": "3 结构化输出",
+          "anchor": "sigil_toc_id_178",
+          "level": 4
+        },
+        {
+          "title": "7.3 Unix管道：将Claude融入命令行工作流",
+          "anchor": "sigil_toc_id_179",
+          "level": 2
+        },
+        {
+          "title": "7.4 实战一：GitHub Actions自动代码审查",
+          "anchor": "sigil_toc_id_180",
+          "level": 2
+        },
+        {
+          "title": "7.4.1 采用官方Action",
+          "anchor": "sigil_toc_id_181",
+          "level": 3
+        },
+        {
+          "title": "1 两重触发模式",
+          "anchor": "sigil_toc_id_182",
+          "level": 4
+        },
+        {
+          "title": "2 参数透传机制",
+          "anchor": "sigil_toc_id_183",
+          "level": 4
+        },
+        {
+          "title": "3 并发控制策略",
+          "anchor": "sigil_toc_id_184",
+          "level": 4
+        },
+        {
+          "title": "7.4.2 直接调用CLI",
+          "anchor": "sigil_toc_id_185",
+          "level": 3
+        },
+        {
+          "title": "7.5 实战二：多阶段CI管道",
+          "anchor": "sigil_toc_id_186",
+          "level": 2
+        },
+        {
+          "title": "7.6 流式输出：实时监控长耗时任务",
+          "anchor": "sigil_toc_id_187",
+          "level": 2
+        },
+        {
+          "title": "7.7 会话管理：跨步骤维持上下文",
+          "anchor": "sigil_toc_id_188",
+          "level": 2
+        },
+        {
+          "title": "7.8 CI 环境配置：生产级清单",
+          "anchor": "sigil_toc_id_189",
+          "level": 2
+        },
+        {
+          "title": "7.8.1 必须设置的环境变量",
+          "anchor": "sigil_toc_id_190",
+          "level": 3
+        },
+        {
+          "title": "7.8.2 性能调优参数",
+          "anchor": "sigil_toc_id_191",
+          "level": 3
+        },
+        {
+          "title": "7.8.3 GitHub Actions中的完整配置模板",
+          "anchor": "sigil_toc_id_192",
+          "level": 3
+        },
+        {
+          "title": "7.8.4 MCP服务器在CI中的配置",
+          "anchor": "sigil_toc_id_193",
+          "level": 3
+        },
+        {
+          "title": "7.9 跨平台CI/CD集成",
+          "anchor": "sigil_toc_id_194",
+          "level": 2
+        },
+        {
+          "title": "7.9.1 GitLab CI/CD配置",
+          "anchor": "sigil_toc_id_195",
+          "level": 3
+        },
+        {
+          "title": "7.9.2 JenkinsPipeline集成配置",
+          "anchor": "sigil_toc_id_196",
+          "level": 3
+        },
+        {
+          "title": "7.9.3 本地自动化脚本",
+          "anchor": "sigil_toc_id_197",
+          "level": 3
+        },
+        {
+          "title": "7.10 安全原则与最佳实践",
+          "anchor": "sigil_toc_id_198",
+          "level": 2
+        },
+        {
+          "title": "7.10.1 最小权限原则",
+          "anchor": "sigil_toc_id_199",
+          "level": 3
+        },
+        {
+          "title": "7.10.2 Secrets管理",
+          "anchor": "sigil_toc_id_200",
+          "level": 3
+        },
+        {
+          "title": "7.10.3 容器隔离",
+          "anchor": "sigil_toc_id_201",
+          "level": 3
+        },
+        {
+          "title": "7.10.4 成本防护",
+          "anchor": "sigil_toc_id_202",
+          "level": 3
+        },
+        {
+          "title": "7.10.5 审计日志",
+          "anchor": "sigil_toc_id_203",
+          "level": 3
+        },
+        {
+          "title": "7.11 从CLI到Agent SDK：Headless模式的编程接口",
+          "anchor": "sigil_toc_id_204",
+          "level": 2
+        },
+        {
+          "title": "7.12 渐进式落地策略",
+          "anchor": "sigil_toc_id_205",
+          "level": 2
+        },
+        {
+          "title": "本章小结",
+          "anchor": "sigil_toc_id_206",
+          "level": 2
+        },
+        {
+          "title": "思考题",
+          "anchor": "sigil_toc_id_207",
+          "level": 2
+        }
+      ],
+      "title": "7.1 从人机交互到无人值守：一次关键的架构演进",
+      "wordCount": 23809,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0,
+      "level": 2
+    },
+    {
+      "chapterUid": 19,
+      "chapterIdx": 19,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "第8章 器以载道：Agent SDK智能体开发套件",
+      "wordCount": 449,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 43,
+      "chapterIdx": 20,
+      "updateTime": 1781688094,
+      "anchors": [
+        {
+          "title": "8.2 核心API：query函数",
+          "anchor": "sigil_toc_id_208",
+          "level": 2
+        },
+        {
+          "title": "8.2.1 Python版本",
+          "anchor": "sigil_toc_id_209",
+          "level": 3
+        },
+        {
+          "title": "8.2.2 TypeScript版本",
+          "anchor": "sigil_toc_id_210",
+          "level": 3
+        },
+        {
+          "title": "8.3 消息类型：解读Claude的输出流",
+          "anchor": "sigil_toc_id_211",
+          "level": 2
+        },
+        {
+          "title": "8.3.1 system/init——会话初始化",
+          "anchor": "sigil_toc_id_212",
+          "level": 3
+        },
+        {
+          "title": "8.3.2 assistant——Claude的响应",
+          "anchor": "sigil_toc_id_213",
+          "level": 3
+        },
+        {
+          "title": "8.3.3 user——工具执行结果",
+          "anchor": "sigil_toc_id_214",
+          "level": 3
+        },
+        {
+          "title": "8.3.4 result——任务完成",
+          "anchor": "sigil_toc_id_215",
+          "level": 3
+        },
+        {
+          "title": "8.4 ClaudeAgentOptions：精细的行为控制",
+          "anchor": "sigil_toc_id_216",
+          "level": 2
+        },
+        {
+          "title": "8.4.1 权限模式详解",
+          "anchor": "sigil_toc_id_217",
+          "level": 3
+        },
+        {
+          "title": "8.4.2 工具权限的模式匹配",
+          "anchor": "sigil_toc_id_218",
+          "level": 3
+        },
+        {
+          "title": "8.5 会话管理：跨调用的上下文延续",
+          "anchor": "sigil_toc_id_219",
+          "level": 2
+        },
+        {
+          "title": "8.5.1 基于session_id的会话延续",
+          "anchor": "sigil_toc_id_220",
+          "level": 3
+        },
+        {
+          "title": "8.5.2 会话分叉",
+          "anchor": "sigil_toc_id_221",
+          "level": 3
+        },
+        {
+          "title": "8.6 自定义工具：扩展Claude的能力边界",
+          "anchor": "sigil_toc_id_222",
+          "level": 2
+        },
+        {
+          "title": "8.6.1 使用@tool装饰器定义工具",
+          "anchor": "sigil_toc_id_223",
+          "level": 3
+        },
+        {
+          "title": "8.6.2 在Agent配置中注册并启用自定义工具",
+          "anchor": "sigil_toc_id_224",
+          "level": 3
+        },
+        {
+          "title": "8.6.3 使用Pydantic模型进行参数验证",
+          "anchor": "sigil_toc_id_225",
+          "level": 3
+        },
+        {
+          "title": "8.7 Agent SDK中的Hooks：程序化的拦截",
+          "anchor": "sigil_toc_id_226",
+          "level": 2
+        },
+        {
+          "title": "8.7.1 PreToolUse：执行前拦截",
+          "anchor": "sigil_toc_id_227",
+          "level": 3
+        },
+        {
+          "title": "8.7.2 PostToolUse：执行后处理",
+          "anchor": "sigil_toc_id_228",
+          "level": 3
+        },
+        {
+          "title": "8.7.3 Agent SDK Hooks与Shell Hooks的关系",
+          "anchor": "sigil_toc_id_229",
+          "level": 3
+        },
+        {
+          "title": "8.8 4道安全防线",
+          "anchor": "sigil_toc_id_230",
+          "level": 2
+        },
+        {
+          "title": "8.9 结构化输出：强制JSON Schema",
+          "anchor": "sigil_toc_id_231",
+          "level": 2
+        },
+        {
+          "title": "8.10 实战：构建代码分析Web服务",
+          "anchor": "sigil_toc_id_232",
+          "level": 2
+        },
+        {
+          "title": "8.11 Agent SDK与Headless CLI：如何选型",
+          "anchor": "sigil_toc_id_233",
+          "level": 2
+        },
+        {
+          "title": "本章小结",
+          "anchor": "sigil_toc_id_234",
+          "level": 2
+        },
+        {
+          "title": "思考题",
+          "anchor": "sigil_toc_id_235",
+          "level": 2
+        }
+      ],
+      "title": "8.1 Agent SDK的定位：从工具到组件",
+      "wordCount": 20169,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0,
+      "level": 2
+    },
+    {
+      "chapterUid": 21,
+      "chapterIdx": 21,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "第9章 集腋成裘：Plugins生态",
+      "wordCount": 569,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 44,
+      "chapterIdx": 22,
+      "updateTime": 1781688094,
+      "anchors": [
+        {
+          "title": "9.2 Plugin的物理结构",
+          "anchor": "sigil_toc_id_236",
+          "level": 2
+        },
+        {
+          "title": "9.2.1 plugin.json：Plugin的“身份证”",
+          "anchor": "sigil_toc_id_237",
+          "level": 3
+        },
+        {
+          "title": "9.2.2 组件的具体格式",
+          "anchor": "sigil_toc_id_238",
+          "level": 3
+        },
+        {
+          "title": "1 命令文件",
+          "anchor": "sigil_toc_id_239",
+          "level": 4
+        },
+        {
+          "title": "2 子智能体文件",
+          "anchor": "sigil_toc_id_240",
+          "level": 4
+        },
+        {
+          "title": "3 Hooks配置文件",
+          "anchor": "sigil_toc_id_241",
+          "level": 4
+        },
+        {
+          "title": "4 MCP配置文件",
+          "anchor": "sigil_toc_id_242",
+          "level": 4
+        },
+        {
+          "title": "9.3 安装与生命周期管理",
+          "anchor": "sigil_toc_id_243",
+          "level": 2
+        },
+        {
+          "title": "9.3.1 安装来源",
+          "anchor": "sigil_toc_id_244",
+          "level": 3
+        },
+        {
+          "title": "9.3.2 日常管理",
+          "anchor": "sigil_toc_id_245",
+          "level": 3
+        },
+        {
+          "title": "9.3.3 本地开发与测试",
+          "anchor": "sigil_toc_id_246",
+          "level": 3
+        },
+        {
+          "title": "9.3.4 存储位置",
+          "anchor": "sigil_toc_id_247",
+          "level": 3
+        },
+        {
+          "title": "9.4 命名空间：多Plugin共存",
+          "anchor": "sigil_toc_id_248",
+          "level": 2
+        },
+        {
+          "title": "9.5 实战：构建团队能力包",
+          "anchor": "sigil_toc_id_249",
+          "level": 2
+        },
+        {
+          "title": "9.5.1 完整目录结构",
+          "anchor": "sigil_toc_id_250",
+          "level": 3
+        },
+        {
+          "title": "9.5.2 plugin.json",
+          "anchor": "sigil_toc_id_251",
+          "level": 3
+        },
+        {
+          "title": "9.5.3 安全扫描子智能体",
+          "anchor": "sigil_toc_id_252",
+          "level": 3
+        },
+        {
+          "title": "9.5.4 Hooks：安全检查脚本",
+          "anchor": "sigil_toc_id_253",
+          "level": 3
+        },
+        {
+          "title": "9.5.5 发布流程",
+          "anchor": "sigil_toc_id_254",
+          "level": 3
+        },
+        {
+          "title": "9.6 私有市场与企业管理",
+          "anchor": "sigil_toc_id_255",
+          "level": 2
+        },
+        {
+          "title": "9.6.1 构建私有市场",
+          "anchor": "sigil_toc_id_256",
+          "level": 3
+        },
+        {
+          "title": "9.6.2 使用私有市场",
+          "anchor": "sigil_toc_id_257",
+          "level": 3
+        },
+        {
+          "title": "9.6.3 组织级Plugin管理",
+          "anchor": "sigil_toc_id_258",
+          "level": 3
+        },
+        {
+          "title": "9.7 Plugin设计原则",
+          "anchor": "sigil_toc_id_259",
+          "level": 2
+        },
+        {
+          "title": "9.7.1 单一职责",
+          "anchor": "sigil_toc_id_260",
+          "level": 3
+        },
+        {
+          "title": "9.7.2 渐进式迭代",
+          "anchor": "sigil_toc_id_261",
+          "level": 3
+        },
+        {
+          "title": "9.7.3 最小权限",
+          "anchor": "sigil_toc_id_262",
+          "level": 3
+        },
+        {
+          "title": "9.7.4 文档是必需品",
+          "anchor": "sigil_toc_id_263",
+          "level": 3
+        },
+        {
+          "title": "9.8 何时将能力打包为Plugin",
+          "anchor": "sigil_toc_id_264",
+          "level": 2
+        },
+        {
+          "title": "9.9 LSP支持与未来演进",
+          "anchor": "sigil_toc_id_265",
+          "level": 2
+        },
+        {
+          "title": "本章小结",
+          "anchor": "sigil_toc_id_266",
+          "level": 2
+        },
+        {
+          "title": "思考题",
+          "anchor": "sigil_toc_id_267",
+          "level": 2
+        }
+      ],
+      "title": "9.1 Plugins的定位：能力的封装与分发",
+      "wordCount": 11189,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0,
+      "level": 2
+    },
+    {
+      "chapterUid": 23,
+      "chapterIdx": 23,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "第10章 炉火纯青：工程化实战——从个人到团队",
+      "wordCount": 598,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0
+    },
+    {
+      "chapterUid": 45,
+      "chapterIdx": 24,
+      "updateTime": 1781688094,
+      "anchors": [
+        {
+          "title": "10.1.1 理解定价结构",
+          "anchor": "sigil_toc_id_268",
+          "level": 3
+        },
+        {
+          "title": "10.1.2 模型选择策略",
+          "anchor": "sigil_toc_id_269",
+          "level": 3
+        },
+        {
+          "title": "10.1.3 上下文管理是成本控制的核心",
+          "anchor": "sigil_toc_id_270",
+          "level": 3
+        },
+        {
+          "title": "10.1.4 Prompt缓存",
+          "anchor": "sigil_toc_id_271",
+          "level": 3
+        },
+        {
+          "title": "10.1.5 成本监控",
+          "anchor": "sigil_toc_id_272",
+          "level": 3
+        },
+        {
+          "title": "10.2 调试：打开黑盒",
+          "anchor": "sigil_toc_id_273",
+          "level": 2
+        },
+        {
+          "title": "10.2.1 --debug模式：执行过程的“X光”",
+          "anchor": "sigil_toc_id_274",
+          "level": 3
+        },
+        {
+          "title": "10.2.2 stream-json：实时透视“思考流”",
+          "anchor": "sigil_toc_id_275",
+          "level": 3
+        },
+        {
+          "title": "10.2.3 PostToolUse Hook：构建持久化审计日志",
+          "anchor": "sigil_toc_id_276",
+          "level": 3
+        },
+        {
+          "title": "1 创建审计脚本",
+          "anchor": "sigil_toc_id_277",
+          "level": 4
+        },
+        {
+          "title": "2 配置settings json",
+          "anchor": "sigil_toc_id_278",
+          "level": 4
+        },
+        {
+          "title": "10.2.4 会话存档与断点调试",
+          "anchor": "sigil_toc_id_279",
+          "level": 3
+        },
+        {
+          "title": "10.2.5 Claude异常行为的诊断思路",
+          "anchor": "sigil_toc_id_280",
+          "level": 3
+        },
+        {
+          "title": "10.3 安全准则：最小权限是底线",
+          "anchor": "sigil_toc_id_281",
+          "level": 2
+        },
+        {
+          "title": "10.3.1 权限模式：第一道防线",
+          "anchor": "sigil_toc_id_282",
+          "level": 3
+        },
+        {
+          "title": "10.3.2 工具权限：精细化控制",
+          "anchor": "sigil_toc_id_283",
+          "level": 3
+        },
+        {
+          "title": "10.3.3 .claudeignore与文件访问控制",
+          "anchor": "sigil_toc_id_284",
+          "level": 3
+        },
+        {
+          "title": "10.3.4 Hook安全扫描",
+          "anchor": "sigil_toc_id_285",
+          "level": 3
+        },
+        {
+          "title": "10.3.5 MCP服务器的信任评估",
+          "anchor": "sigil_toc_id_286",
+          "level": 3
+        },
+        {
+          "title": "10.3.6 API 密钥的生命周期管理",
+          "anchor": "sigil_toc_id_287",
+          "level": 3
+        },
+        {
+          "title": "10.4 大型代码库：在有限上下文窗口中驾驭百万行代码",
+          "anchor": "sigil_toc_id_288",
+          "level": 2
+        },
+        {
+          "title": "10.4.1 层次化CLAUDE.md",
+          "anchor": "sigil_toc_id_289",
+          "level": 3
+        },
+        {
+          "title": "10.4.2 引导搜索，而非全量阅读",
+          "anchor": "sigil_toc_id_290",
+          "level": 3
+        },
+        {
+          "title": "10.4.3 子智能体：构建模块化的上下文边界",
+          "anchor": "sigil_toc_id_291",
+          "level": 3
+        },
+        {
+          "title": "10.4.4 上下文压缩与精细化管理",
+          "anchor": "sigil_toc_id_292",
+          "level": 3
+        },
+        {
+          "title": "10.5 指令：写好CLAUDE.md与Prompt",
+          "anchor": "sigil_toc_id_293",
+          "level": 2
+        },
+        {
+          "title": "10.5.1 CLAUDE.md编写原则",
+          "anchor": "sigil_toc_id_294",
+          "level": 3
+        },
+        {
+          "title": "10.5.2 精准表达技巧",
+          "anchor": "sigil_toc_id_295",
+          "level": 3
+        },
+        {
+          "title": "1 量化一切",
+          "anchor": "sigil_toc_id_296",
+          "level": 4
+        },
+        {
+          "title": "2 示例驱动",
+          "anchor": "sigil_toc_id_297",
+          "level": 4
+        },
+        {
+          "title": "3 明确边界",
+          "anchor": "sigil_toc_id_298",
+          "level": 4
+        },
+        {
+          "title": "10.5.3 分步确认",
+          "anchor": "sigil_toc_id_299",
+          "level": 3
+        },
+        {
+          "title": "10.6 团队落地：从个人到组织的跃迁",
+          "anchor": "sigil_toc_id_300",
+          "level": 2
+        },
+        {
+          "title": "10.6.1 共享配置：团队统一的基石",
+          "anchor": "sigil_toc_id_301",
+          "level": 3
+        },
+        {
+          "title": "10.6.2 CLAUDE.md的治理规范",
+          "anchor": "sigil_toc_id_302",
+          "level": 3
+        },
+        {
+          "title": "10.6.3 组织级策略管理",
+          "anchor": "sigil_toc_id_303",
+          "level": 3
+        },
+        {
+          "title": "10.6.4 渐进式能力建设路线图",
+          "anchor": "sigil_toc_id_304",
+          "level": 3
+        },
+        {
+          "title": "10.6.5 新人Claude Code培训计划",
+          "anchor": "sigil_toc_id_305",
+          "level": 3
+        },
+        {
+          "title": "10.7 SDD生态与工作流的融合",
+          "anchor": "sigil_toc_id_306",
+          "level": 2
+        },
+        {
+          "title": "10.7.1 SDD四层生态架构",
+          "anchor": "sigil_toc_id_307",
+          "level": 3
+        },
+        {
+          "title": "10.7.2 工作流推荐组合方案",
+          "anchor": "sigil_toc_id_308",
+          "level": 3
+        },
+        {
+          "title": "10.8 全局视图：8种核心机制的协奏",
+          "anchor": "sigil_toc_id_309",
+          "level": 2
+        },
+        {
+          "title": "本章小结",
+          "anchor": "sigil_toc_id_310",
+          "level": 2
+        },
+        {
+          "title": "思考题",
+          "anchor": "sigil_toc_id_311",
+          "level": 2
+        }
+      ],
+      "title": "10.1 成本控制：让Token为你工作，而不是烧钱",
+      "wordCount": 18707,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0,
+      "level": 2
+    },
+    {
+      "chapterUid": 25,
+      "chapterIdx": 25,
+      "updateTime": 1781520976,
+      "level": 1,
+      "title": "后记 庖丁解牛，游刃有余",
+      "wordCount": 2142,
+      "price": -1,
+      "isMPChapter": 0,
+      "paid": 0
+    }
+  ],
+  "info": {
+    "bookId": "3300212700",
+    "deepLink": "https://weread.qq.com/book-detail?type=1&v=99032c10813abb996g010247",
+    "title": "Claude Code实战：Harness工程之道",
+    "author": "黄佳",
+    "cover": "https://cdn.weread.qq.com/weread/cover/8/cpplatform_7njrkm2zzykaqk3xxph84p/t6_cpplatform_7njrkm2zzykaqk3xxph84p1781520967.jpg",
+    "newRating": 859,
+    "intro": "本书系统介绍了Claude Code的技术架构与工程化实践。全书从“软件工程”视角，解析了从命令行助手到可编程Agent的演进路径，并围绕Claude Code的四层架构模型展开，深入探讨了记忆系统（CLAUDE.md）、技能（Skills）、子智能体（SubAgents）、事件钩子（Hooks）与MCP等核心机制的设计哲学与协同原理。书中不仅提供了翔实的技术选型指南、组件配置方法和触发机制对比，更通过大量实战案例，展示了如何构建安全、高效、可维护的AI辅助编程工作流，涵盖从个人开发到团队协作，再到与CI/CD流水线集成的企业级部署全流程。 本书适合具备一定编程基础，并希望将Claude Code深度集成至日常开发与团队流程中的开发者、全栈工程师和技术团队负责人等阅读。",
+    "isbn": "9787115696533",
+    "newRatingDetail": {
+      "good": 171,
+      "fair": 27,
+      "poor": 6,
+      "recent": 21,
+      "deepV": 126,
+      "myRating": "",
+      "title": ""
+    },
+    "category": "计算机-编程设计",
+    "publishTime": "2026-06-01 00:00:00",
+    "publisher": "人民邮电出版社有限公司",
+    "newRatingCount": 204
+  }
+}

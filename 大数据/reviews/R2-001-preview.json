@@ -1,0 +1,429 @@
+{
+  "title": "大数据知识网 · R2-001 待批准",
+  "updated": "2026-11-24",
+  "current": {
+    "plane": "spark",
+    "node": "shuffle",
+    "note": "正在从 Spark 批处理概念过渡到第一次日报对账。已讨论分区、DAG 和 Shuffle。上机及 SQL 独立实操水平尚未确认。"
+  },
+  "problem": {
+    "question": "同一份支付明细，怎样按支付日和商家算出可信日报，并验证 Spark 的结果与 MySQL 一致？",
+    "scene": "商家支付日报。输入包含跨日支付、重复 event_id 和失败记录。对齐时区、去重规则、有效状态及金额精度。",
+    "explanation": "先统一统计口径，去重并筛选有效支付，再按支付日与商家求和。Spark 可在输入分区内先做局部汇总，必要时按分组键交换部分结果，再做最终合并。",
+    "next": "先手算或用 MySQL 定出基准，再用本地 Spark SQL 跑同一份数据。观察 EXPLAIN 的执行计划。",
+    "pass": "两份输出逐行一致，能指出这条执行计划是否有 Exchange，以及它为什么出现在该位置。"
+  },
+  "planes": [
+    {
+      "id": "model",
+      "title": "指标与建模",
+      "question": "怎样定义可对账的支付日报？",
+      "nodes": [
+        {
+          "id": "grain",
+          "title": "事件粒度",
+          "summary": "一条明细代表一次支付事件。"
+        },
+        {
+          "id": "dedup",
+          "title": "去重键",
+          "summary": "用业务事件标识识别重复。"
+        },
+        {
+          "id": "time",
+          "title": "支付时间",
+          "summary": "用支付时区确定归属日。"
+        },
+        {
+          "id": "status",
+          "title": "业务状态",
+          "summary": "确定哪些支付可以纳入统计。"
+        }
+      ],
+      "edges": [
+        {
+          "from": "grain",
+          "to": "dedup",
+          "label": "粒度决定唯一键"
+        },
+        {
+          "from": "time",
+          "to": "grain",
+          "label": "事件时间确定归属日"
+        },
+        {
+          "from": "status",
+          "to": "grain",
+          "label": "状态限定有效事件"
+        }
+      ]
+    },
+    {
+      "id": "kafka",
+      "title": "Kafka 与数据接入",
+      "question": "业务变化怎样成为可靠且可重放的数据？",
+      "nodes": [
+        {
+          "id": "source",
+          "title": "生产输入",
+          "summary": "业务事件或 CDC 产生记录。"
+        },
+        {
+          "id": "partition",
+          "title": "分区",
+          "summary": "分区承载独立有序的记录序列。"
+        },
+        {
+          "id": "offset",
+          "title": "Offset",
+          "summary": "标记记录在某一分区的位置。"
+        },
+        {
+          "id": "group",
+          "title": "消费组",
+          "summary": "在消费组内分配分区读取工作。"
+        },
+        {
+          "id": "replica",
+          "title": "副本",
+          "summary": "分区副本支持可用性。"
+        }
+      ],
+      "edges": [
+        {
+          "from": "source",
+          "to": "partition",
+          "label": "发布消息"
+        },
+        {
+          "from": "partition",
+          "to": "offset",
+          "label": "标记分区内位置"
+        },
+        {
+          "from": "group",
+          "to": "partition",
+          "label": "分配消费"
+        },
+        {
+          "from": "replica",
+          "to": "partition",
+          "label": "复制分区"
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "title": "存储与表管理",
+      "question": "历史数据怎样组织、查询和修订？",
+      "nodes": [
+        {
+          "id": "file",
+          "title": "文件或对象",
+          "summary": "保存原始数据与计算结果。"
+        },
+        {
+          "id": "parquet",
+          "title": "Parquet",
+          "summary": "列式组织支持列裁剪。"
+        },
+        {
+          "id": "metadata",
+          "title": "表元数据",
+          "summary": "组织分区与可追踪的表快照。"
+        }
+      ],
+      "edges": [
+        {
+          "from": "file",
+          "to": "parquet",
+          "label": "承载列式文件"
+        },
+        {
+          "from": "metadata",
+          "to": "parquet",
+          "label": "记录数据文件"
+        }
+      ]
+    },
+    {
+      "id": "spark",
+      "title": "Spark",
+      "question": "同一份支付数据怎样在分区间执行，如何接上实时输入？",
+      "nodes": [
+        {
+          "id": "input",
+          "title": "输入分区",
+          "summary": "输入切分影响扫描并行度。"
+        },
+        {
+          "id": "plan",
+          "title": "Stage 与 Task",
+          "summary": "执行计划决定各阶段的执行任务。"
+        },
+        {
+          "id": "shuffle",
+          "title": "Shuffle",
+          "summary": "按分组需要重新分布记录或中间结果。"
+        },
+        {
+          "id": "aggregate",
+          "title": "最终聚合",
+          "summary": "合并各分区部分结果。"
+        },
+        {
+          "id": "lineage",
+          "title": "血统",
+          "summary": "记录依赖，支持上游输出重算。"
+        },
+        {
+          "id": "source",
+          "title": "Kafka 流式输入",
+          "summary": "消费 Kafka 事件并衔接流式查询。"
+        }
+      ],
+      "edges": [
+        {
+          "from": "input",
+          "to": "plan",
+          "label": "分区形成各阶段任务"
+        },
+        {
+          "from": "plan",
+          "to": "shuffle",
+          "label": "计划决定是否交换"
+        },
+        {
+          "from": "shuffle",
+          "to": "aggregate",
+          "label": "送入最终汇总"
+        },
+        {
+          "from": "lineage",
+          "to": "plan",
+          "label": "根据依赖重算任务"
+        }
+      ]
+    },
+    {
+      "id": "stream",
+      "title": "实时计算语义",
+      "question": "乱序、迟到和重启时，怎样持续算准一个指标？",
+      "nodes": [
+        {
+          "id": "input",
+          "title": "输入切分",
+          "summary": "根据来源划分读入工作。"
+        },
+        {
+          "id": "window",
+          "title": "事件时间与窗口",
+          "summary": "按事件发生时间聚合。"
+        },
+        {
+          "id": "state",
+          "title": "状态",
+          "summary": "保存尚需更新的中间结果。"
+        },
+        {
+          "id": "watermark",
+          "title": "水位线",
+          "summary": "用于迟到处理与状态清理。"
+        },
+        {
+          "id": "checkpoint",
+          "title": "检查点",
+          "summary": "支持处理进度与状态恢复。"
+        }
+      ],
+      "edges": [
+        {
+          "from": "input",
+          "to": "window",
+          "label": "提供事件"
+        },
+        {
+          "from": "window",
+          "to": "state",
+          "label": "维护窗口汇总"
+        },
+        {
+          "from": "watermark",
+          "to": "state",
+          "label": "影响清理时机"
+        },
+        {
+          "from": "checkpoint",
+          "to": "state",
+          "label": "支持恢复"
+        }
+      ]
+    },
+    {
+      "id": "serve",
+      "title": "查询与结果服务",
+      "question": "怎样平衡结果正确性、查询延迟和新鲜度？",
+      "nodes": [
+        {
+          "id": "detail",
+          "title": "明细查询",
+          "summary": "保留查询灵活性。"
+        },
+        {
+          "id": "aggregate",
+          "title": "预聚合",
+          "summary": "提前计算高频报表结果。"
+        },
+        {
+          "id": "api",
+          "title": "查询接口",
+          "summary": "对应用提供指标与更新时间。"
+        }
+      ],
+      "edges": [
+        {
+          "from": "detail",
+          "to": "api",
+          "label": "服务支持明细读取"
+        },
+        {
+          "from": "aggregate",
+          "to": "api",
+          "label": "服务支持汇总读取"
+        }
+      ]
+    },
+    {
+      "id": "ops",
+      "title": "部署、调度与运维",
+      "question": "作业怎样提交、监控、诊断和补跑？",
+      "nodes": [
+        {
+          "id": "schedule",
+          "title": "资源与调度",
+          "summary": "安排作业提交与资源分配。"
+        },
+        {
+          "id": "monitor",
+          "title": "监控",
+          "summary": "观察阶段、任务和运行指标。"
+        },
+        {
+          "id": "backfill",
+          "title": "补跑",
+          "summary": "修复缺失或错误批次。"
+        }
+      ],
+      "edges": [
+        {
+          "from": "schedule",
+          "to": "monitor",
+          "label": "暴露运行指标"
+        },
+        {
+          "from": "monitor",
+          "to": "backfill",
+          "label": "定位需恢复的批次"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "title": "质量与治理",
+      "question": "怎样知道结果可信，问题出现时能否定位？",
+      "nodes": [
+        {
+          "id": "reconcile",
+          "title": "对账",
+          "summary": "核对原始、有效明细和汇总。"
+        },
+        {
+          "id": "lineage",
+          "title": "血缘",
+          "summary": "追踪指标来源。"
+        },
+        {
+          "id": "access",
+          "title": "权限",
+          "summary": "限制数据访问。"
+        },
+        {
+          "id": "rules",
+          "title": "质量规则",
+          "summary": "发现缺失、重复和口径差异。"
+        }
+      ],
+      "edges": [
+        {
+          "from": "rules",
+          "to": "reconcile",
+          "label": "产生检查差异"
+        },
+        {
+          "from": "lineage",
+          "to": "reconcile",
+          "label": "追踪差异来源"
+        },
+        {
+          "from": "access",
+          "to": "lineage",
+          "label": "限定血缘与数据可见范围"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "model/grain",
+      "to": "quality/reconcile",
+      "label": "统一统计口径"
+    },
+    {
+      "from": "model/time",
+      "to": "stream/window",
+      "label": "支付时间定义窗口"
+    },
+    {
+      "from": "kafka/offset",
+      "to": "stream/checkpoint",
+      "label": "记录进度并支持重放"
+    },
+    {
+      "from": "kafka/partition",
+      "to": "stream/input",
+      "label": "影响输入切分"
+    },
+    {
+      "from": "kafka/offset",
+      "to": "spark/source",
+      "label": "偏移量定义可读取的批段"
+    },
+    {
+      "from": "spark/source",
+      "to": "stream/input",
+      "label": "为实时查询提供输入"
+    },
+    {
+      "from": "storage/parquet",
+      "to": "spark/input",
+      "label": "文件布局影响扫描切分"
+    },
+    {
+      "from": "spark/aggregate",
+      "to": "serve/aggregate",
+      "label": "提供日报结果"
+    },
+    {
+      "from": "stream/state",
+      "to": "quality/reconcile",
+      "label": "对照同口径批量结果"
+    },
+    {
+      "from": "spark/plan",
+      "to": "ops/monitor",
+      "label": "观察阶段与任务指标"
+    }
+  ],
+  "investigations": [],
+  "updates": []
+}

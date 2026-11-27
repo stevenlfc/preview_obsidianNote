@@ -1,0 +1,230 @@
+{
+  "nodes": [
+    {
+      "id": "intro",
+      "type": "text",
+      "text": "C03 Skills：从重复经验到可检验方法\n书内知识按问题分组；点击文件卡阅读细节。\n外部笔记单独分组，关系说明在知识卡。",
+      "x": 0,
+      "y": 0,
+      "width": 1500,
+      "height": 150
+    },
+    {
+      "id": "group0",
+      "type": "group",
+      "label": "书内：组成与职责",
+      "x": 0,
+      "y": 200,
+      "width": 490,
+      "height": 650
+    },
+    {
+      "id": "K0015",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0015-Skill目录：入口、资料、模板与脚本.md",
+      "x": 25,
+      "y": 260,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "K0016",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0016-YAML元数据：每个字段决定什么.md",
+      "x": 25,
+      "y": 445,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "group1",
+      "type": "group",
+      "label": "书内：先给线索，再读细节",
+      "x": 520,
+      "y": 200,
+      "width": 490,
+      "height": 650
+    },
+    {
+      "id": "K0004",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0004-渐进式披露：按需给知识.md",
+      "x": 545,
+      "y": 260,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "group2",
+      "type": "group",
+      "label": "书内：怎样选中方法",
+      "x": 1040,
+      "y": 200,
+      "width": 490,
+      "height": 650
+    },
+    {
+      "id": "K0017",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0017-触发：显式入口、自动匹配与两种调用开关.md",
+      "x": 1065,
+      "y": 260,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "K0018",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0018-description公式：功能、触发场景与核心能力.md",
+      "x": 1065,
+      "y": 445,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "group3",
+      "type": "group",
+      "label": "书内：怎样执行并交付",
+      "x": 0,
+      "y": 920,
+      "width": 490,
+      "height": 650
+    },
+    {
+      "id": "K0019",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0019-正文路由与约束：何时读、去哪读、读到什么.md",
+      "x": 25,
+      "y": 980,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "K0021",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0021-参数替换：整串参数与位置参数.md",
+      "x": 25,
+      "y": 1165,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "K0022",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0022-动态上下文：先取得事实，再送入模型.md",
+      "x": 25,
+      "y": 1350,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "group4",
+      "type": "group",
+      "label": "书内：行动边界",
+      "x": 520,
+      "y": 920,
+      "width": 490,
+      "height": 650
+    },
+    {
+      "id": "K0020",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0020-权限控制：预授权、工具排除与执行环境.md",
+      "x": 545,
+      "y": 980,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "group5",
+      "type": "group",
+      "label": "书内：选择组织方式",
+      "x": 1040,
+      "y": 920,
+      "width": 490,
+      "height": 650
+    },
+    {
+      "id": "K0023",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0023-类型与模式：参考、任务、复合怎样选.md",
+      "x": 1065,
+      "y": 980,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "K0026",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0026-安装范围与共享：个人、项目和插件.md",
+      "x": 1065,
+      "y": 1165,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "group6",
+      "type": "group",
+      "label": "书内：验证与实际创建",
+      "x": 0,
+      "y": 1640,
+      "width": 490,
+      "height": 650
+    },
+    {
+      "id": "K0024",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0024-测试与迭代：选对方法、做对任务、付出多少.md",
+      "x": 25,
+      "y": 1700,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "K0025",
+      "type": "file",
+      "file": "学习/读书笔记/Claude Code实战：Harness工程之道/知识卡/K0025-实际创建：从重复需求到可检验文件.md",
+      "x": 25,
+      "y": 1885,
+      "width": 440,
+      "height": 160
+    },
+    {
+      "id": "external",
+      "type": "group",
+      "label": "外部扩展：已读笔记与关系依据",
+      "x": 0,
+      "y": 2400,
+      "width": 1530,
+      "height": 600
+    },
+    {
+      "id": "ex0",
+      "type": "text",
+      "text": "外部扩展｜任务/背景/约束补充正文写法\n[[学习/AI/提示词模板#总结IDEA提示词使用]]\n这是补充关系，不作为原书覆盖。",
+      "x": 25,
+      "y": 2470,
+      "width": 440,
+      "height": 430
+    },
+    {
+      "id": "ex1",
+      "type": "text",
+      "text": "外部扩展｜信息价值与预算补充按需读取\n[[学习/AI/AI-Agent设计模式]]\n这是补充关系，不作为原书覆盖。",
+      "x": 525,
+      "y": 2470,
+      "width": 440,
+      "height": 430
+    },
+    {
+      "id": "ex2",
+      "type": "text",
+      "text": "外部扩展｜可感知承诺补充测试与治理\n[[学习/AI/Agent体系搭建计划/findings#研究发现]]\n这是补充关系，不作为原书覆盖。",
+      "x": 1025,
+      "y": 2470,
+      "width": 440,
+      "height": 430
+    }
+  ],
+  "edges": []
+}
